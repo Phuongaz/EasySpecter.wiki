@@ -1,4 +1,4 @@
-You need to [spawn specter](https://github.com/Phuongaz/EasySpecter/wiki) first
+You need to [spawn specter](https://github.com/Phuongaz/EasySpecter/wiki/Create-specter) first
 
 
 - Chat
